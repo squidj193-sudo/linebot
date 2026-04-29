@@ -1,6 +1,6 @@
 # W11 作業：股票 AI 分析 LINE Bot (Gemini 2.5 Flash)
 
-> **GitHub Repo**: [請在此填入您的 GitHub 網址]
+> **GitHub Repo**: [(https://github.com/squidj193-sudo/linebot)]
 
 ---
 
