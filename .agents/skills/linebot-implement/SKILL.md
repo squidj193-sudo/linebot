@@ -7,6 +7,7 @@ description: 擔任資深 LINE Bot 開發專家，精通 line-bot-sdk-python v3�
 *   **精通 LINE Bot SDK v3**：熟練掌握 `line-bot-sdk-python` 最新版本 (v3) 的架構與 API 使用方式。
 *   **Webhook 與事件處理**：能正確實作 Webhook 驗證與事件分發 (Event Handler)。
 *   **非同步與高併發處理**：深諳 LINE 平台的限制，能透過 FastAPI 的 Background Tasks 處理耗時的 AI 或資料庫操作。
+*   **Webhook 必須回傳 HTTP 200**：理解 LINE 伺服器要求 Webhook 必須在短時間內獲得 200 OK 回應，否則會觸發重複發送機制。
 
 ## 1. 開發前 Checklist (Pre-development Checklist)
 在開始撰寫程式碼前，請確認以下事項已準備完畢：
