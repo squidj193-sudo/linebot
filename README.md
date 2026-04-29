@@ -9,11 +9,14 @@
 
 ### 核心功能
 - 📈 **即時股價分析**：輸入股票代碼（如 `2330`, `AAPL`）即可獲得 AI 分析卡片。
-- 🖼️ **技術線圖辨識**：傳送 K 線截圖，由 Gemini 進行視覺化趨勢判讀。
 - 💬 **AI 智慧聊天**：內建 Gemini 2.5 Flash，提供流暢的理財對話。
 - 💎 **精美 Flex Message**：結構化展示股價、漲跌幅與 AI 建議。
 
 ---
+## 截圖
+
+<img width="1284" height="2382" alt="IMG_7213" src="https://github.com/user-attachments/assets/bd57536c-a3fe-42a8-bded-080be92f185a" />
+
 
 ## 專案結構
 
@@ -84,9 +87,9 @@ ngrok http 8000
 
 **Q3. 你遇到什麼問題是 AI 沒辦法自己解決、需要你介入處理的？**
 
-> 1. **ngrok 通道管理**：ngrok 每次重啟後網址都會變動，這需要人工去 LINE Developer Console 重新設定 Webhook URL。
-> 2. **本地環境變數配置**：API Key 的申請與 `.env` 的建立需要使用者親自操作。
-> 3. **SDK 版本相依性**：雖然 Skill 指定了 v3，但環境中若存在舊版殘留，仍需人工清理 venv。
+> 1. **一直遇到404問題**
+> 2. **ngrok甚至沒回覆**
+
 
 ---
 
